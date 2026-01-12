@@ -12,9 +12,6 @@ class Settings extends Model
         'lang',
     ];
 
-    /**
-     * Un setting appartient à un utilisateur
-     */
     public function user()
     {
         return $this->belongsTo(User::class);
