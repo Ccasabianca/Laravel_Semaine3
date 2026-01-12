@@ -14,10 +14,9 @@ class OrderSeeder extends Seeder
         $user = User::where('email', 'test@example.com')->first();
 
 
-        Order::create([
-            'user_id' => $user->id,
-            'status'  => 'paid',
-            'amount'  => 50.00,
+        $user->orders()->create([
+            'status' => 'paid',
+            'amount' => 50.00,
         ]);
     }
 }
