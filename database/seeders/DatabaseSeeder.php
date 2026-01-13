@@ -24,7 +24,9 @@ class DatabaseSeeder extends Seeder
 
         $this->call([
             SettingsSeeder::class,
-            OrderSeeder::class
+            ProductOrderSeeder::class,
+            SubscriptionOrderSeeder::class,
+            OrderSeeder::class,
         ]);
     }
 }
